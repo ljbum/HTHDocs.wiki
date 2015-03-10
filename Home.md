@@ -166,8 +166,26 @@ desc: String
 #### Static Way
 * 리스트 출력, 사용자는 카테고리 n depth 접근하여 발견
 * 리스트 정렬, 필터, 갱신 이슈
+* List structure from RedisCache
+```
+[
+'의사': {
+totalCount: 100
+recommend: {
+}
+recommendCount: 10
+new: {
 
-#### Status+@ Way
+}
+newCount: 10
+}, 
+'프로그래머': {
+
+}
+]
+```
+
+#### Static+@ Way
 
 ## @Message
 어른과 아이 사이의 대화 Process
