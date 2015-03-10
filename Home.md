@@ -57,8 +57,8 @@ column | type | example | etc
 --- | --- | --- | ---
 id | String | '' | Primary Key, Index
 user_id | FK | '' | NOT NULL
-gauge@1 | Int | 0~4 | for MapReduce?, NOT NULL
-gauge@2 | Int | 0, 1 | Same as Type, NOT NULL
+gauge@1 | Float or Int | 0~4, 0.5, 1.5 ... | for MapReduce?, NOT NULL
+gauge@2 | Float or Int | 0, 1 | Same as Type, NOT NULL
 field_id | FK | '' | NOT NULL
 works | Object | '' | work_id as FK
 educations | Object | '' | education_id as FK
