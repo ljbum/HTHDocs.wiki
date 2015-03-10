@@ -20,6 +20,7 @@ Date | Desc | Etc
 
 # Product v0.1.0
 ## Main Functions
+* 유저 [@User](https://github.com/ljbum/HTHDocs/wiki#user)
 * 프로필 [@Profile](https://github.com/ljbum/HTHDocs/wiki#profile)
 * 어른 아이 매칭 [@Matching](https://github.com/ljbum/HTHDocs/wiki#matching)
 * 쪽지 보내기 [@StaticMessage](https://github.com/ljbum/HTHDocs/wiki#staticmessage)
@@ -29,6 +30,21 @@ Date | Desc | Etc
 * 이미지 서버
 * 알림
 
+## @User
+### Process
+
+### Structure
+#### Model & Table: 'User'
+##### Table
+column | type | example | etc
+--- | --- | --- | ---
+id |
+email |
+passwordHash |
+created_at |
+modified_at |
+thumbnail | Object
+
 ## @Profile
 ### Process
 * 회원가입 > 프로필 작성 (어른 or 아이) > 프로필 작성 완료
@@ -37,9 +53,9 @@ Date | Desc | Etc
 * 로그인 > 홈 접근 > 메세지 조회 > 메세지 작성 > 프로필 작성 > 프로필 작성 완료
 
 ### Structure
-#### Model & Table: 'Profile'
+#### Model: 'Profile'
 
-##### Type1
+##### Table1
 column | type | example | etc
 --- | --- | --- | ---
 id | String
@@ -52,7 +68,7 @@ field_id | FK | '' | Index
 1@experienceDesc | String
 2@interestDesc | String
 
-##### Type2 (Current)
+##### Table2 (Current)
 column | type | example | etc
 --- | --- | --- | ---
 id | String | '' | Primary Key, Index
@@ -63,6 +79,8 @@ field_id | FK | '' | NOT NULL
 works | Array[Object] | '' | work_id as FK
 educations | Array[Object] | '' | education_id as FK
 desc | String |
+|
+thumbnail | Object
 ```
 프로필 객체는 업무 여부와 교육 여부를 모두 가질 수 있음
 단, 이 때 유저는 자신이 [어른]에 가까운지 [아이]에 가까운지 지정할 수 있음
