@@ -247,14 +247,17 @@ column | type | example | desc
 id |
 user_id | FK
 message_id | FK
+action | 'String' | ['send', 'delete', ...]
 new_status | 'String' | ['open', 'closed', 'deleted']
 new_visibility | 'String' | ['public', 'private']
 created_at | Date
 
 * 최초 메세지 발송시 MessageDict 생성
 * n명 이상의 유저가 messages 작성 가능
-* 메세지를 한쪽에서 Close 하는 경우, 상대방은 리스트는 출력되나 삭제된 상태가 표시되고 더 이상 메세지를 주고받을 수 없어야 함
+* 메세지를 한쪽에서 Close 하는 경우
   * 삭제 주체와 객체 모두 [Tab:Closed]에서 해당 메세지를 보아야 함
+  * 'Closed' 된 상태에서 메시지를 발송하면 발송주체에 의해 History에 남는다 ('send', status null)
+  * 해당 메세지에 응답이 발생하면 다시 'Open'으로 변경되고 양쪽 모두 [Tab:Open]으로 이동
   * 이 때, Global-notification History를 통해서 알려주어야 함
 * Private > Public은 가능하나 그 반대는 불가능
 * Delete Policy
