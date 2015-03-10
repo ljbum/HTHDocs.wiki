@@ -20,9 +20,9 @@ Date | Desc | Etc
 
 # Product v0.1.0
 ## Main Functions
-* 프로필 [@Profile]()
-* 어른 아이 매칭 [@Matching]()
-* 쪽지 보내기 [@StaticMessage]()
+* 프로필 [@Profile](https://github.com/ljbum/HTHDocs/wiki#profile)
+* 어른 아이 매칭 [@Matching](https://github.com/ljbum/HTHDocs/wiki#matching)
+* 쪽지 보내기 [@StaticMessage](https://github.com/ljbum/HTHDocs/wiki#staticmessage)
 
 ## Alpha Functions
 * 블로그
