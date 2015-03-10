@@ -177,27 +177,24 @@ created_at: Date
 * 리스트 정렬, 필터, 갱신 이슈
 * List structure from RedisCache
   * 유저가 recommend / new에 해당하는 n개를 모두 스크롤 하면, 전체 보기 버튼 출력
+  * n개는 Cron이 돌 때 변경할 수 있도록 (remaining Cron update-timer) 제공되고, Admin에서 개수 변경 가능
   * recommend 구울 때의 추천 로직 필요
 ```
 [
 field_id['의사']: {
 gauge[0, '어른'] : {
   totalCount: 3999
-  recommend : {
-
-  }
-  new : {
-
-  }
+  recommend : [{profile}, ...]
+  new : [{profile}, ...]
+  tags(WIP) : [tag['#tag']:{count, [{profile}, ...]}, ...]
+  works(WIP) : [work['name']: {count, [{profile}, ...]}, ...]
 }
 gauge[1, '아이'] : {
-  totalCount: 3111
-  recommend: {
-
-  }
-  new : {
-
-  }
+  totalCount: 4111
+  recommend : [{profile}, ...]
+  new: [{profile}, ...]
+  tags(WIP) : [tag['#tag']:{count, [{profile}, ...]}, ...]
+  educations(WIP) : [education['name']: {count, [{profile}, ...]}, ...]
 }
 }, 
 field_id['프로그래머']: {
