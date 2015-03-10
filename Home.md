@@ -38,12 +38,24 @@ Date | Desc | Etc
 ##### Table
 column | type | example | etc
 --- | --- | --- | ---
-id |
-email |
-passwordHash |
-created_at |
-modified_at |
+id | String | | PK
+name | String | '' | 
+email | String | | Index
+passwordHash | Bcrypt
+created_at | Date | | nested already
+modified_at | Date
 thumbnail | Object
+
+* 이름은 프리미엄 유저의 경우 직접 설정 가능 고려
+
+* thumbnail
+```
+{
+url: ''
+modified_at:
+url_before: ''
+}
+```
 
 ## @Profile
 ### Process
@@ -79,6 +91,8 @@ field_id | FK | '' | NOT NULL
 works | Array[Object] | '' | work_id as FK
 educations | Array[Object] | '' | education_id as FK
 desc | String |
+created_at | Date | | nested already
+modified_at | Date |
 |
 thumbnail | Object
 ```
