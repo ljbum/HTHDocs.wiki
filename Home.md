@@ -176,21 +176,42 @@ created_at: Date
 * 리스트 출력, 사용자는 카테고리 n depth 접근하여 발견
 * 리스트 정렬, 필터, 갱신 이슈
 * List structure from RedisCache
+  * 유저가 recommend / new에 해당하는 n개를 모두 스크롤 하면, 전체 보기 버튼 출력
+  * recommend 구울 때의 추천 로직 필요
 ```
 [
-'의사': {
-totalCount: 100
-recommend: {
-}
-recommendCount: 10
-new: {
+field_id['의사']: {
+gauge[0, '어른'] : {
+  totalCount: 3999
+  recommend : {
 
+  }
+  new : {
+
+  }
 }
-newCount: 10
+gauge[1, '아이'] : {
+  totalCount: 3111
+  recommend: {
+
+  }
+  new : {
+
+  }
+}
 }, 
-'프로그래머': {
+field_id['프로그래머']: {
 
 }
+]
+```
+* ListAll Structure from RedisCache
+  * 한번에 Cache에 저장 가능한 개수 지정
+  * 이 경우, 저장되지 못하는 Profile은 어떻게?
+  * Cache Logic
+```
+ownKey['프로그래머:0'] : [
+{profile}, ...
 ]
 ```
 
