@@ -60,8 +60,8 @@ user_id | FK | '' | NOT NULL
 gauge@1 | Float or Int | 0~4, 0.5, 1.5 ... | for MapReduce?, NOT NULL
 gauge@2 | Float or Int | 0, 1 | Same as Type, NOT NULL
 field_id | FK | '' | NOT NULL
-works | Object | '' | work_id as FK
-educations | Object | '' | education_id as FK
+works | Array[Object] | '' | work_id as FK
+educations | Array[Object] | '' | education_id as FK
 desc | String |
 ```
 프로필 객체는 업무 여부와 교육 여부를 모두 가질 수 있음
