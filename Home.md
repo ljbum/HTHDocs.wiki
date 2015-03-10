@@ -46,13 +46,13 @@ id | String
 user_id | FK | '' | Index
 type | String | 'experience' or 'interest' | Index
 field_id | FK | '' | Index
-1@ workHistory | Object | [@workHistory] | if 'experience'
-1@ workYears | Int | 
-1@ workYesrsFlag | Bool | true or false | is using custom workYears
-1@ experienceDesc | String
-2@ interestDesc | String
+1@workHistory | Object | [@workHistory] | if 'experience'
+1@workYears | Int | 
+1@workYesrsFlag | Bool | true or false | is using custom workYears
+1@experienceDesc | String
+2@interestDesc | String
 
-##### Type2
+##### Type2 (Current)
 column | type | example | etc
 --- | --- | --- | ---
 id | String
@@ -61,15 +61,22 @@ gauge@1 | Int | 0~4 | for MapReduce?
 gauge@2 | Int | 0, 1 | Same as Type
 field_id | FK
 works | Object | '' | work_id as FK
-educations | Object | education_id as FK
+educations | Object | '' | education_id as FK
 desc | String |
 
 프로필 객체는 업무 여부와 교육 여부를 모두 가질 수 있음
+
 단, 이 때 유저는 자신이 [어른]에 가까운지 [아이]에 가까운지 지정할 수 있음
+
 지정 방식은 1) 게이지 2) 택일 로 가능
+
 데이터 구조는 링크드인에 가까움
+
 이유는, 어느 어른과 아이도 업무/교육 정보 둘 다를 가질 수 있고
+
 업무 경험이 있어도 배우고자 할 경우 (고졸 취업) 고려
+
+
 
 
 * Controller
