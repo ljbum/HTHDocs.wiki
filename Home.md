@@ -159,9 +159,15 @@ desc: String
 ## @Matching
 어른과 아이 매칭을 위한 Process
 
-### Case1 : Gauge[0,1]을 사용하는 경우, 즉 어른&아이 Matching Model
-* 유저 Profile을 Cron으로 읽은 뒤, Map Reduce(If possible)로 그룹핑해서 Redis Cache로 n Set 만들어 제공, n(<10)마다 갱신.
+### Case1 : Gauge[0,1], 어른-아이 Matching Model
+#### MapReduce Way
+* 유저 Profile을 Cron으로 읽은 뒤, Map Reduce(If possible)로 그룹핑해서 Redis Cache로 n Set 만들어 제공, n(<10)마다 갱신
 
+#### Static Way
+* 리스트 출력, 사용자는 카테고리 n depth 접근하여 발견
+* 리스트 정렬, 필터, 갱신 이슈
+
+#### Status+@ Way
 
 ## @Message
 어른과 아이 사이의 대화 Process
