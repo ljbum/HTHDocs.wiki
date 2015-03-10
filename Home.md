@@ -26,8 +26,8 @@ Date | Desc | Etc
 
 ## Alpha Functions
 * 블로그
-* 블로그를 위한 이미지 서버
-
+* 이미지 서버
+* 알림
 
 ## @Profile
 프로필 작성 Process
