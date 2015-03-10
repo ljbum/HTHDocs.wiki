@@ -237,15 +237,18 @@ field_id | PK | '' | NULL, 필드 Ref, 필수는 아님, 존재 시 추후 /[fie
 messages | Array[Object]
 created_at | Date
 modified_at | Date
-visibility | 'String' | ['public', 'private']
+visibility | 'String' | ['public', 'private'] | Index?
 status | 'String' | ['open', 'closed', 'deleted']
 
 * 최초 메세지 발송시 MessageDict 생성
 * n명 이상의 유저가 messages 작성 가능
-* 메세지를 한쪽에서 delete 하는 경우, 상대방은 출력되나 더 이상 메세지를 주고받을 수 없음
+* 메세지를 한쪽에서 delete 하는 경우, 상대방은 리스트는 출력되나 삭제된 상태가 표시되고 더 이상 메세지를 주고받을 수 없어야 함
+  * 삭제 주체와 객체 모두 [Tab:Deleted]에서 해당 메세지를 보아야 함
+  * 이 때, Global-notification History를 통해서 알려주어야 함
 * Delete Policy
   * If 'public' : 생성자만 삭제 가능, 삭제시 닫힘 상태로 변경
   * If 'private' : 생성자
+* 양방향성, 어른도 메세지를 작성 가능하게 할 것인가?
 
 
 # Product v0.2.0
