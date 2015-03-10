@@ -23,7 +23,7 @@ Date | Desc | Etc
 * 유저 [@User](https://github.com/ljbum/HTHDocs/wiki#user)
 * 프로필 [@Profile](https://github.com/ljbum/HTHDocs/wiki#profile)
 * 어른 아이 매칭 [@Matching](https://github.com/ljbum/HTHDocs/wiki#matching)
-* 쪽지 보내기 [@StaticMessage](https://github.com/ljbum/HTHDocs/wiki#staticmessage)
+* 쪽지 보내기 [@Message](https://github.com/ljbum/HTHDocs/wiki#message)
 
 ## More Functions (If possible)
 * 블로그
@@ -153,17 +153,17 @@ desc: String
 }
 ```
 
-
-
 ### Controller
 ### View
-
-
 
 ## @Matching
 어른과 아이 매칭을 위한 Process
 
-## @StaticMessage
+### Case1 : Gauge[0,1]을 사용하는 경우, 즉 어른&아이 Matching Model
+* 유저 Profile을 Cron으로 읽은 뒤, Map Reduce(If possible)로 그룹핑해서 Redis Cache로 n Set 만들어 제공, n(<10)마다 갱신.
+
+
+## @Message
 어른과 아이 사이의 대화 Process
 
 
