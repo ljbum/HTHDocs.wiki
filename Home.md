@@ -45,6 +45,8 @@ passwordHash | String | '' | Bcrypt
 created_at | Date | | nested already
 modified_at | Date
 thumbnail | Object
+|
+webConfig | Object
 
 * 이름은 프리미엄 유저의 경우 직접 설정 가능 고려
 
