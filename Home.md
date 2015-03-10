@@ -238,17 +238,32 @@ messages | Array[Object]
 created_at | Date
 modified_at | Date
 visibility | 'String' | ['public', 'private'] | Index?
-status | 'String' | ['open', 'closed', 'deleted']
+status | 'String' | ['open', 'closed'] | 'deleted'는 History 내에서만 존재
+
+#### Model: 'MessageHistory'
+##### Table
+column | type | example | desc
+--- | --- | --- | ---
+id |
+user_id | FK
+message_id | FK
+new_status | 'String' | ['open', 'closed', 'deleted']
+new_visibility | 'String' | ['public', 'private']
+created_at | Date
 
 * 최초 메세지 발송시 MessageDict 생성
 * n명 이상의 유저가 messages 작성 가능
-* 메세지를 한쪽에서 delete 하는 경우, 상대방은 리스트는 출력되나 삭제된 상태가 표시되고 더 이상 메세지를 주고받을 수 없어야 함
-  * 삭제 주체와 객체 모두 [Tab:Deleted]에서 해당 메세지를 보아야 함
+* 메세지를 한쪽에서 Close 하는 경우, 상대방은 리스트는 출력되나 삭제된 상태가 표시되고 더 이상 메세지를 주고받을 수 없어야 함
+  * 삭제 주체와 객체 모두 [Tab:Closed]에서 해당 메세지를 보아야 함
   * 이 때, Global-notification History를 통해서 알려주어야 함
+* Private > Public은 가능하나 그 반대는 불가능
 * Delete Policy
-  * If 'public' : 생성자만 삭제 가능, 삭제시 닫힘 상태로 변경
-  * If 'private' : 생성자
+  * If 'public' : 생성자만 'Closed'로 변경가능, 대화에 참여한 사람들만 [Tab:Closed]에서 열람 가능, 참여자가 삭제하는 경우 History에 남은 기록을 기준으로 [Tab:Closed] 내에서 출력 여부 결정
+  * If 'private'
+    * 생성자, Target 공통 : Quit 액션 이후, 즉 [Tab:Closed]에서만 삭제 가능. 삭제시 자신의 목록에서 사라지며 복구 불가. 상대방은 Closed 상태로 유지되며 상대의 삭제여부는 열람 불가. 이 때, 다시 메세지를 주고 받으며 'Open'으로 Dict 상태가 바뀌어도 이미 삭제된 대화는 복구 불가.
 * 양방향성, 어른도 메세지를 작성 가능하게 할 것인가?
+* Deleted message dict를 얼만큼 보관해야 하는가?
+  * 모두 삭제한 경우, 삭제 이관 가능한 상태로 변경하고 n 일 후 분리된 하드로 옮김
 
 
 # Product v0.2.0
@@ -259,3 +274,9 @@ status | 'String' | ['open', 'closed', 'deleted']
 # Product v1.0.0
 ## Main Functions (WIP)
 * 프리미엄 기능
+
+
+# ETC
+## 참고할 Service & Url
+* StackOverflow : profile & badge model
+* LinkedIn
