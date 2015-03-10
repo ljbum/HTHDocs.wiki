@@ -23,12 +23,13 @@ Date | Desc | Etc
 * 유저 [@User](https://github.com/ljbum/HTHDocs/wiki#user)
 * 프로필 [@Profile](https://github.com/ljbum/HTHDocs/wiki#profile)
 * 어른 아이 매칭 [@Matching](https://github.com/ljbum/HTHDocs/wiki#matching)
-* 쪽지 보내기 [@Message](https://github.com/ljbum/HTHDocs/wiki#message)
+* 쪽지 보내기 + 쪽지 평가 [@Message](https://github.com/ljbum/HTHDocs/wiki#message)
 
 ## More Functions (If possible)
 * 블로그
 * 이미지 서버
 * 알림
+* 유저(or 프로필) 좋아요 기능
 
 ## @User
 ### Process
