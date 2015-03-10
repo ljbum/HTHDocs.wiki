@@ -24,13 +24,19 @@ Date | Desc | Etc
 * 어른 아이 매칭 [@Matching](https://github.com/ljbum/HTHDocs/wiki#matching)
 * 쪽지 보내기 [@StaticMessage](https://github.com/ljbum/HTHDocs/wiki#staticmessage)
 
-## Alpha Functions
+## More Functions (If possible)
 * 블로그
 * 이미지 서버
 * 알림
 
 ## @Profile
 프로필 작성 Process
+### I/O
+* 어른:
+* 아이:
+
+### Process
+
 
 ## @Matching
 어른과 아이 매칭을 위한 Process
