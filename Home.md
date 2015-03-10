@@ -168,9 +168,10 @@ desc: String
 
 
 # Product v0.2.0
-## Main Functions
+## Main Functions (WIP)
 * Reputation Engine
+* Field / Works / Education Page (Board)
 
 # Product v1.0.0
-## Main Functions
+## Main Functions (WIP)
 * 프리미엄 기능
