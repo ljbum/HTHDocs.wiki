@@ -111,6 +111,7 @@ created_at | Date | | nested already
 modified_at | Date |
 |
 thumbnail | Object
+tags | Array[Object] | 
 ```
 프로필 객체는 업무 여부와 교육 여부를 모두 가질 수 있음
 단, 이 때 유저는 자신이 [어른]에 가까운지 [아이]에 가까운지 지정할 수 있음
@@ -150,6 +151,14 @@ status: ['open', 'close', 'deleted']
 started_at: Date(Year, Month)
 ended_at: Date(Year, Month)
 desc: String
+}
+```
+* tags (WIP)
+  * 부적절한 태그가 입력되는 경우를 고려, 출력시 tagsValidator(?) 필요할 듯
+```
+{
+tagName: ''
+created_at: Date
 }
 ```
 
