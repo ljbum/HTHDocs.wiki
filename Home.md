@@ -76,6 +76,35 @@ desc | String |
   * 프리미엄 유저는 무제한
   * 유저의 활성 정도에 따라 추가하는 경우 고려
   * 친구 초대시 n개 추가 제공 고려
+* field_id는 AutoComplete로 초기 Set 내에서 입력 가능
+  * 신규 추가하는 경우, Matching 제외, 검수 후 가능
+* works
+```
+{
+work_id: PK
+order: Int
+created_at: Date
+modified_at: Date
+status: ['open', 'close', 'deleted']
+started_at: Date(Year, Month)
+ended_at: Date(Year, Month)
+desc: String
+}
+```
+* educations
+```
+{
+education_id: PK
+order: Int
+created_at: Date
+modified_at: Date
+status: ['open', 'close', 'deleted']
+started_at: Date(Year, Month)
+ended_at: Date(Year, Month)
+desc: String
+}
+```
+
 
 
 ### Controller
