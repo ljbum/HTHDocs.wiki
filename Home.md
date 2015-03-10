@@ -11,8 +11,8 @@ Date | Desc | Etc
 # MVP Targeting
 ## Best
 * [최종 선별] 이전 [@v0.1.0](https://github.com/ljbum/HTHDocs/wiki#product-v010)
-* [1차 베타 테스트] 이전 @[v0.2.0](https://github.com/ljbum/HTHDocs/wiki#product-v020)
-* [해외 연수] 이전 @[v1.0.0](https://github.com/ljbum/HTHDocs/wiki#product-v100)
+* [1차 베타 테스트] 이전 [@v0.2.0](https://github.com/ljbum/HTHDocs/wiki#product-v020)
+* [해외 연수] 이전 [@v1.0.0](https://github.com/ljbum/HTHDocs/wiki#product-v100)
 
 ## Normal
 * [최종 선별] Skip
@@ -30,12 +30,28 @@ Date | Desc | Etc
 * 알림
 
 ## @Profile
-프로필 작성 Process
-### I/O
-* 어른:
-* 아이:
-
 ### Process
+* 회원가입 > 프로필 작성 (어른 or 아이) > 프로필 작성 완료
+* 회원가입 > 홈 접근 > 메세지 조회 > 메세지 작성 > 프로필 작성 > 프로필 작성 완료
+* 로그인 > 프로필 작성 (or 추가) > 프로필 작성 완료
+* 로그인 > 홈 접근 > 메세지 조회 > 메세지 작성 > 프로필 작성 > 프로필 작성 완료
+
+### Structure
+* Table: 'Profile'
+
+column | type | example | etc
+--- | --- | --- | ---
+id | String
+user_id | String
+type | String | 'experience' or 'interest' | Index
+field_id | 
+
+
+
+
+* Controller
+* View
+
 
 
 ## @Matching
