@@ -37,7 +37,7 @@ Date | Desc | Etc
 * 로그인 > 홈 접근 > 메세지 조회 > 메세지 작성 > 프로필 작성 > 프로필 작성 완료
 
 ### Structure
-#### Table: 'Profile'
+#### Model & Table: 'Profile'
 
 ##### Type1
 column | type | example | etc
@@ -79,8 +79,8 @@ desc | String |
 
 
 
-* Controller
-* View
+### Controller
+### View
 
 
 
