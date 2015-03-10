@@ -55,11 +55,11 @@ field_id | FK | '' | Index
 ##### Type2 (Current)
 column | type | example | etc
 --- | --- | --- | ---
-id | String
-user_id |
-gauge@1 | Int | 0~4 | for MapReduce?
-gauge@2 | Int | 0, 1 | Same as Type
-field_id | FK
+id | String | '' | Primary Key, Index
+user_id | FK | '' | NOT NULL
+gauge@1 | Int | 0~4 | for MapReduce?, NOT NULL
+gauge@2 | Int | 0, 1 | Same as Type, NOT NULL
+field_id | FK | '' | NOT NULL
 works | Object | '' | work_id as FK
 educations | Object | '' | education_id as FK
 desc | String |
