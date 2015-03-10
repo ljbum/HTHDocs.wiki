@@ -42,9 +42,12 @@ Date | Desc | Etc
 column | type | example | etc
 --- | --- | --- | ---
 id | String
-user_id | String
+user_id | FK
 type | String | 'experience' or 'interest' | Index
-field_id | 
+field_id | FK
+workHistory | Object | [@workHistory] | if 'experience'
+workYears | Int | 
+workYesrsFlag | Bool | true or false | is using custom workYears
 
 
 
