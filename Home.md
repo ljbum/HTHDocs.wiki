@@ -171,7 +171,7 @@ created_at: Date
 어른과 아이 매칭을 위한 Process
 
 ### Case1 : Gauge[0,1], 어른-아이 Matching Model
-#### MapReduce Way
+#### MapReduce Way(WIP)
 * 유저 Profile을 Cron으로 읽은 뒤, Map Reduce(If possible)로 그룹핑해서 Redis Cache로 n Set 만들어 제공, n(<10)마다 갱신
 
 #### Static Way
@@ -224,6 +224,28 @@ ownKey['프로그래머:1'] : [
 
 ## @Message
 어른과 아이 사이의 대화 Process
+
+### Structure
+#### Model: 'Message'('MessageDict')
+
+##### Table
+column | type | example | etc
+--- | --- | --- | ---
+id |
+user_id | PK | '' | NOT NULL, 생성자 Ref
+field_id | PK | '' | NULL, 필드 Ref, 필수는 아님, 존재 시 추후 /[field] 에서 연결 가능
+messages | Array[Object]
+created_at | Date
+modified_at | Date
+visibility | 'String' | ['public', 'private']
+status | 'String' | ['open', 'closed', 'deleted']
+
+* 최초 메세지 발송시 MessageDict 생성
+* n명 이상의 유저가 messages 작성 가능
+* 메세지를 한쪽에서 delete 하는 경우, 상대방은 출력되나 더 이상 메세지를 주고받을 수 없음
+* Delete Policy
+  * If 'public' : 생성자만 삭제 가능, 삭제시 닫힘 상태로 변경
+  * If 'private' : 생성자
 
 
 # Product v0.2.0
