@@ -47,8 +47,22 @@ modified_at | Date
 thumbnail | Object
 |
 webConfig | Object
+isVerified | Int | 0, 1 | Premium model
+verifiedInfo | Object | 
 
-* 이름은 프리미엄 유저의 경우 직접 설정 가능 고려
+* 프리미엄 유저
+  * 실명 인증 제공
+  * 닉네임 직접 설정 (랜덤 부여) 고려
+    * 혹은, 닉네임은 아무렇게 설정 가능하고, 추가로 실명(realName) 필드 추가
+
+* verifiedInfo
+```
+{
+phoneNumber:
+realName:
+address: [?]
+}
+```
 
 * thumbnail
 ```
