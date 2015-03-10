@@ -40,8 +40,8 @@ column | type | example | etc
 --- | --- | --- | ---
 id | String | | PK
 name | String | '' | 
-email | String | | Index
-passwordHash | Bcrypt
+email | String | '' | 
+passwordHash | String | '' | Bcrypt
 created_at | Date | | nested already
 modified_at | Date
 thumbnail | Object
