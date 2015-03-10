@@ -245,7 +245,7 @@ status | 'String' | ['open', 'closed'] | 'deleted'는 History 내에서만 존�
 column | type | example | desc
 --- | --- | --- | ---
 id |
-user_id | FK
+user_id | FK | ['', 'admin'] | 
 message_id | FK
 action | 'String' | ['send', 'delete', ...]
 new_status | 'String' | ['open', 'closed', 'deleted']
