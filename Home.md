@@ -10,13 +10,39 @@ Date | Desc | Etc
 
 # MVP Targeting
 ## Best
-* [최종 선별] 이전 [@v0.1.0]()
-* [1차 베타 테스트] 이전 @[v0.2.0]()
+* [최종 선별] 이전 [@v0.1.0](https://github.com/ljbum/HTHDocs/wiki#product-v010)
+* [1차 베타 테스트] 이전 @[v0.2.0](https://github.com/ljbum/HTHDocs/wiki#product-v020)
+* [해외 연수] 이전 @[v1.0.0](https://github.com/ljbum/HTHDocs/wiki#product-v100)
 
 ## Normal
 * [최종 선별] Skip
-* [1차 베타 테스트] 이전 @1차
+* [1차 베타 테스트] 이전 [@v0.1.0](https://github.com/ljbum/HTHDocs/wiki#product-v010)
 
 # Product v0.1.0
+## Main Functions
+* 프로필 [@Profile]()
+* 어른 아이 매칭 [@Matching]()
+* 쪽지 보내기 [@StaticMessage]()
+
+## Alpha Functions
+* 블로그
+* 블로그를 위한 이미지 서버
+
+
+## @Profile
+프로필 작성 Process
+
+## @Matching
+어른과 아이 매칭을 위한 Process
+
+## @StaticMessage
+어른과 아이 사이의 대화 Process
+
 
 # Product v0.2.0
+## Main Functions
+* Reputation Engine
+
+# Product v1.0.0
+## Main Functions
+* 프리미엄 기능
