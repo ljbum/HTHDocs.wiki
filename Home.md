@@ -264,7 +264,7 @@ created_at | Date
 * 양방향성, 어른도 메세지를 작성 가능하게 할 것인가?
 * Deleted message dict를 얼만큼 보관해야 하는가?
   * 모두 삭제한 경우, 삭제 이관 가능한 상태로 변경하고 n 일 후 분리된 하드로 옮김
-
+* 메시지의 휘발성 여부
 
 # Product v0.2.0
 ## Main Functions (WIP)
@@ -274,6 +274,7 @@ created_at | Date
 # Product v1.0.0
 ## Main Functions (WIP)
 * 프리미엄 기능
+* Chat 기능 (서버 내 저장되지 않는 메세지)
 
 
 # ETC
