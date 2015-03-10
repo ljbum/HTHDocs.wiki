@@ -210,9 +210,15 @@ field_id['프로그래머']: {
 ownKey['프로그래머:0'] : [
 {profile}, ...
 ]
+ownKey['프로그래머:1'] : [
+{profile}, ...
+]
 ```
 
 #### Static+@ Way
+* Socket.io를 활용한 비동기적 추천 알림
+  * Recommend 어른or아이에서 랜덤 추출해서 Global-Notification 영역에서 출력
+  * 이 때, 내가 조회한 Profile을 Cookie or LocalDB를 통해 필터링 하면 좋음
 
 ## @Message
 어른과 아이 사이의 대화 Process
