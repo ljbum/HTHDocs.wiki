@@ -82,6 +82,7 @@
 ## TODO
 
 * [ ] 스키마 작성
+* [ ] Index 체크 (From KorDB) (later)
 * [ ] RethinkDB >> MySQL
 * [ ] Routes 변경
 * [ ] API 기본 작성
