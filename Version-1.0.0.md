@@ -105,5 +105,28 @@ n 0.12.0
 
 Redis Server 2.8.4
 sudo apt-get install redis-server
+
+Nginx 1.4.6
+apt-get install -y nginx libpcre3 libpcre3-dev libssl-dev
+wget http://zlib.net/zlib-1.2.8.tar.gz && tar xvzf zlib-1.2.8.tar.gz
+wget http://nginx.org/download/nginx-1.4.6.tar.gz && tar xvzf nginx-1.4.6.tar.gz && cd nginx-1.4.6
+
+./configure \
+      --sbin-path=/usr/sbin/nginx \
+      --conf-path=/etc/nginx/nginx.conf \
+      --pid-path=/run/nginx.pid \
+      --prefix=/etc/nginx \
+      --with-http_ssl_module \
+      --error-log-path=/var/log/nginx/error.log \
+      --http-log-path=/var/log/nginx/access.log \
+      --user=www-data \
+      --group=www-data \
+      --with-zlib=../zlib-1.2.8
+ 
+ 
+make
+make install
+ 
+service nginx restart
 ```
 
