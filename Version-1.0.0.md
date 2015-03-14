@@ -103,7 +103,7 @@ https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
 npm install -g n
 n 0.12.0
 
-Redis
+Redis Server 2.8.4
 sudo apt-get install redis-server
 ```
 
