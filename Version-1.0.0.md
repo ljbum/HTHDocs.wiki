@@ -86,3 +86,24 @@
 * [ ] RethinkDB >> MySQL
 * [ ] Routes 변경
 * [ ] API 기본 작성
+
+## TODO-later
+
+* [ ] Docker
+* [ ] MongoDB (or RethinkDB)
+
+# Server setting
+* Ubuntu 14.04 / Vagrant
+```
+MySQL 5.6
+sudo apt-get install mysql-server-5.6
+
+NodeJS 0.12
+https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
+npm install -g n
+n 0.12.0
+
+Redis
+sudo apt-get install redis-server
+```
+
