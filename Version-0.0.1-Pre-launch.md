@@ -13,5 +13,6 @@
 * 도메인 등록 필요 / 서버 확보 필요
   * 단, 면접 이후에 도메인 확보해도 될 듯
   * 서버는 AWS Free Tier 확보해서 진행해도 됨
+* Google Analytics 붙이는 것을 추천
 * Target Due Date
   * 20일(금) 이전
