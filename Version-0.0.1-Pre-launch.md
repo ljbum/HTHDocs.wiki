@@ -10,7 +10,8 @@
 * 참고 사이트 [QU: Ask Anything](http://askqu.co/)
 * 추천 사항: 로고, 첨부 이미지, 메인 색상, 문구, Q&A(6개 정도)
 * Infographic 첨부되면 더 좋음
-* 도메인 등록 필요
+* 도메인 등록 필요 / 서버 확보 필요
   * 단, 면접 이후에 도메인 확보해도 될 듯
+  * 서버는 AWS Free Tier 확보해서 진행해도 됨
 * Target Due Date
   * 20일(금) 이전
