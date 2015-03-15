@@ -72,6 +72,18 @@
 * 참고: 디자이너를 위한 리소스는 제외되어 있음 (NAS 등)
 * 참고: 시리즈 A 이후의 회사의 일반적인 제공 비용은 KRW 2,000,000~3,000,000
 
+## Dev Tools for Team
+* Atlassian JIRA (or YouTrack)
+  * Issue Tracking 즉 개발팀 업무 진행을 위한 툴로, 현재는 불필요하나 Starter Pack을 써 보는 것은 나쁘지 않음
+  * 단 가급적 Account를 10개 이내로 유지하여 과다 지출을 방지
+  * JIRA 기준 $10 for 10 Users (Starter Package) / $1,200 for 25 Users
+* Wiki (Atlassian Confluence)
+  * $10 for 10 Users / $1,200 for 25 Users
+  * 마찬가지로 개발팀 인원에 따라 제공하며, 문서화 방안은 Github 등을 사용해도 무방
+* Git Remote Repository (GitLab or Github Enterprise)
+  * Github Bronze(10 private repository) 기준 $25 / month
+  * Bitbucket(5 Users Free) 사용해도 무방
+
 ## 연봉
 * 회사 내규 혹은 협의에 따름
 
