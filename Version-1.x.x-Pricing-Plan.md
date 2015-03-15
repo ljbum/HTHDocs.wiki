@@ -72,6 +72,7 @@
 * 기타 개발 툴은 개발자 연봉 혹은 예비비 내에서 해결하도록 하고, 추후 예산 확보시 제공하도록
 * 참고: 디자이너를 위한 리소스는 제외되어 있음 (NAS 등)
 * 참고: 시리즈 A 이후의 회사의 일반적인 제공 비용은 KRW 2,000,000~3,000,000
+
 ### Total Estimation
 * KRW 2,915,600 on each person
 
@@ -87,6 +88,7 @@
 * Git Remote Repository (GitLab or Github Enterprise)
   * Github Bronze(10 private repository) 기준 $25 / month
   * Bitbucket(5 Users Free) 사용해도 무방
+
 ### Total Estimation
 * KRW 50,760 / month
 
