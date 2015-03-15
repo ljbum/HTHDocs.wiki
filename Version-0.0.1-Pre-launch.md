@@ -4,6 +4,6 @@
 ## Launchrock
 * [launchrock.com](https://www.launchrock.com/project/signup)
 ![](https://s3.amazonaws.com/launchrock-assets/wp/img6-sabta-homepage.png)
-* $5 / month
+* $5 / month for custom CSS & custom domain (or xxx.launchrock.com)
 
 ## Single Page Development
