@@ -7,3 +7,9 @@
 * $5 / month for custom CSS & custom domain (or xxx.launchrock.com)
 
 ## Single Page Development
+* 참고 사이트 [QU: Ask Anything](http://askqu.co/)
+* 추천 사항: 로고, 첨부 이미지, 메인 색상, 문구, Q&A(6개 정도)
+* 도메인 등록 필요
+  * 단, 면접 이후에 도메인 확보해도 될 듯
+* Target Due Date
+  * 20일(금) 이전
