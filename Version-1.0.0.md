@@ -154,3 +154,38 @@ server {
 }
 ```
 
+# Pricing
+## Free Tier
+* n개월 까지 [Free Tier](http://aws.amazon.com/ko/free/) 이용
+* Provider region = Tokyo
+* 최대 1년 간 아래 항목을 지원
+  * EC2 t2.micro 제공
+  * S3 5GB 제공 (GET 20,000 / PUT 2,000)
+  * RDS AZ micro 제공 (20GB Storage / 20GB Backup / 10,000,000 I/O)
+  * SES 62,000개 제공공
+
+## After
+* 2015.03.15 기준 환율 1,128
+* AWS EC2
+  * 2대의 m3.large (1 for Web Service  / 1 for API)
+    * m3.large 기준 시간당 $0.203
+    * vCPU 2, ECU 6.5, 7.5 GB Memory, 32GB SSD Storage
+    * 750시간 기준 매월 KRW 171,738 x 2 = 343,476
+  * 1대의 t2.small (for Test)
+    * t2.small 기준 시간당 $0.040, 8GB EBS Magnetic 기준 월별 GB당 $0.080
+    * vCPU 1, 2 GB Memory, 8GB Storage
+    * 750시간 기준 매월 KRW 33,840 + 722 = 34,562
+* AWS RDS
+  * 최대 2대의 db.m3.medium (1 for Master / 1 for Slave)
+    * db.m3.medium 기준 시간당 $0.120
+    * vCPU 1, 3.75 GB Memory
+    * 750시간 기준 매월 KRW 101,520 x 2 = 203,040
+* AWS ElasticCache
+  * 1대의 cache.m3.xlarge
+    * cache.m3.xlarge 기준 시간당 $0.485
+    * vCPU 4, 13.3 GB Memory
+    * 750시간 기준 매월 KRW 410,310
+* AWS S3
+  * Storage 1TB 미만 $0.0330 GB 당
+  * Output 1GB/월 초과시 0.140 GB 당
+  * 측정 기준이 모호하여, 예비비로 매월 $50 할당, KRW 56,400
