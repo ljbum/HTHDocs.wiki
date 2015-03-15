@@ -92,6 +92,16 @@
 ### Total Estimation
 * KRW 50,760 / month
 
+## IT Resource for Company
+### 내부 네트워크 비용
+* 추후 산정
+
+### Google Apps Email
+* 사용자당 매월 5 달러 ([링크](https://www.google.com/work/apps/business/pricing.html))
+
+### Zendesk (or 국내 CS 툴)
+* 추후 산정
+
 ## 연봉
 * 회사 내규 혹은 협의에 따름
 
